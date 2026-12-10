@@ -10,7 +10,7 @@ Skills for working in the OurSharedMagnets repo.
 User says: "postman", "collection", "api docs", "newman"
 
 ### Steps
-1. Read OCR-docs `docs/VISION.md` for product registry
+1. Read OCR-docs `docs/OCR_VISION.md` for product registry
 2. Read OSE `CLAUDE.md` for API contract and route table
 3. Build Postman collection mirroring all OSE endpoints
 4. Organize by: public routes, admin routes, form routes, feature flag routes
@@ -26,7 +26,7 @@ User says: "postman", "collection", "api docs", "newman"
 User says: "franchise", "playbook", "corridor playbook", "operator guide"
 
 ### Steps
-1. Read OCR-docs `docs/VISION.md` for product registry and corridor definitions
+1. Read OCR-docs `docs/OCR_VISION.md` for product registry and corridor definitions
 2. Compile operational knowledge from all products:
    - OSG: game night format and setup
    - OSP: onboarding and recognition
@@ -58,7 +58,7 @@ User says: "api docs", "document api", "developer guide"
 User says: "ritual skill", "execution skill", "how to run"
 
 ### Steps
-1. Read OCR-docs `docs/VISION.md` for product roles
+1. Read OCR-docs `docs/OCR_VISION.md` for product roles
 2. Define the ritual execution sequence: pre-event setup → event execution → post-event capture
 3. Map which product handles each step
 4. Create a single-file skill that a corridor operator can follow end-to-end
