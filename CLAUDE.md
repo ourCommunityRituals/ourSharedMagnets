@@ -1,6 +1,6 @@
 # CLAUDE.md — OurSharedMagnets (OSM)
 
-> **Session protocol**: Read this file → Read OCR-docs `docs/VISION.md` → Understand OSM's role in the OCR product line → Execute the task.
+> **Session protocol**: Read this file → Read OCR-docs `docs/OCR_VISION.md` → Understand OSM's role in the OCR product line → Execute the task.
 
 ---
 
@@ -83,7 +83,26 @@ Product id in that file: `osm`.
 | README.md | Public-facing description | Present |
 | SKILL.md | Reusable skills | Present |
 
-Vision lives in OCR-docs `docs/VISION.md` only.
+Vision lives in OCR-docs `docs/OCR_VISION.md` only.
+
+---
+
+## Environment: staging, not the owner's computer
+
+A standing order from the owner (2026-11-14) for every session.
+
+- **Staging is the environment of record.** Work is run and checked against staging (`stg.oursharedevents.com`, `stg.ourwkrp.com`). A result counts when it is seen on staging, or in the CI that deploys to it.
+- **Never the owner's own computer.** Do not ask the owner to run, build, seed or check anything on their machine, and do not plan work that depends on it. A throwaway worker inside a CI job or a session's own container is a test rig: it can support a result, and it does not stand in for staging.
+- **One exception: a private showcase instance.** Its data file and built pages stay private. They are never committed, loaded into staging or published until the owner says the people named in them have agreed.
+- **This grants nothing else.** Staging changes only through CI after a merge to `main`. Who merges, who deploys and who holds credentials are unchanged, and production is not staging.
+
+## Thread limits: budget, three tries, one owner per PR
+
+A standing order from the owner (2026-11-27) for every session.
+
+- **Budget.** At the start, write a rough budget on the checklist (for example 1 hour, or 3 CI runs). At twice the budget, stop and report what is done and what is left. Go on only when the owner says so.
+- **Three tries, then stop.** After 3 failed tries at the same thing (the same failing test, check, command or fix), stop and report what was tried, the exact error, and the next idea. No fourth try without the owner's word.
+- **One owner per PR.** Only the session that opened a PR pushes to it. Any other session sends its finding to that session or to the owner, and does not push. The owner can hand a PR to a new session in words.
 
 ---
 
@@ -93,7 +112,7 @@ All production-grade decisions follow the CCR (Critical, Conservative, Recursive
 
 ---
 
-*Derived from OCR-docs/docs/VISION.md*
-*Last updated: April 5 2026*
+*Derived from OCR-docs/docs/OCR_VISION.md*
+*Last updated: December 10 2026 (v2: owner standing orders of 2026-11-14 and 2026-11-27 added; vision path corrected to `docs/OCR_VISION.md`)*
 *Owner: Matt*
-*Status: ACTIVE*
+*Status: edited 2026-12-10, awaiting human review.*
